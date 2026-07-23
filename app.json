@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "小圈日历",
+    "slug": "shared-calendar",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "backgroundColor": "#f7f2e8"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.local.sharedcalendar"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#f7f2e8"
+      },
+      "package": "com.local.sharedcalendar"
+    },
+    "web": {
+      "name": "小圈日历",
+      "shortName": "小圈",
+      "lang": "zh-CN",
+      "themeColor": "#f7f2e8",
+      "backgroundColor": "#f7f2e8",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "允许小圈日历访问照片，用于添加打卡记录。"
+        }
+      ]
+    ]
+  }
+}

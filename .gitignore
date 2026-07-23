@@ -1,0 +1,13 @@
+node_modules/
+.agents/
+.codex/
+.expo/
+.expo-export-*/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+System.Drawing.Drawing2D.GraphicsPath
+web-preview.html
